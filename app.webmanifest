@@ -1,0 +1,25 @@
+{
+  "name": "十日残响",
+  "short_name": "十日残响",
+  "description": "弥津港的十日轮回",
+  "lang": "zh-Hans",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#090e11",
+  "theme_color": "#0b1013",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
